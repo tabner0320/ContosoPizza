@@ -1,0 +1,17 @@
+﻿<table class="table mt-5">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Gluten Free</th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach (var pizza in Model.PizzaList)
+    {
+        <tr>
+            <td>@pizza.Name</td>
+            <td>@(pizza.IsGlutenFree ? "✔️" : "")</td>
+        </tr>
+    }
+    </tbody>
+</table>
