@@ -32,3 +32,14 @@ This project demonstrates how to build a basic RESTful Web API using ASP.NET Cor
 1. Clone the repository:
    ```bash
    git clone https://github.com/tabner0320/ContosoPizza.git
+
+2. Navigate to the project folder:
+   cd ContosoPizza
+
+3. Run the application:
+   dotnet run
+
+4. Open in browser:
+   https://localhost:5001/swagger
+
+   
