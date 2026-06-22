@@ -1,7 +1,5 @@
 # ContosoPizza
 
-# ContosoPizza
-
 ContosoPizza is a simple ASP.NET Core Web API project built as part of a learning module on creating web APIs with controllers.
 
 ##  Overview
